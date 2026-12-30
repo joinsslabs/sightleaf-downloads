@@ -2,8 +2,8 @@
 
 Installers for Sightleaf, the screenshot annotator for Windows and Mac.
 
-- [Download for Windows](https://github.com/joinsslabs/sightleaf-downloads/releases/latest/download/Sightleaf-Windows.exe)
-- [Download for Mac](https://github.com/joinsslabs/sightleaf-downloads/releases/latest/download/Sightleaf-Mac.dmg) (macOS 12.3 or later)
+- [Download for Windows](https://github.com/joinsslabs/sightleaf-downloads/raw/main/Sightleaf-Windows.exe)
+- [Download for Mac](https://github.com/joinsslabs/sightleaf-downloads/raw/main/Sightleaf-Mac.dmg) (macOS 12.3 or later)
 
 This is an early preview. Your computer will warn you the first time, because the app is not yet signed with a paid developer certificate.
 
